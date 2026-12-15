@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DocumentTabsGrouping (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "DocumentTabsGrouping (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
