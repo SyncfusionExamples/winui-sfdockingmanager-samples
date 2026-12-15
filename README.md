@@ -16,5 +16,6 @@ This repository contains the samples that demonstrate the features of SfDockingM
    <td><a href="Samples/Serialization">Serialization</a></td>
    <td><a href="Samples/MVVM">MVVM Support</a></td>
    <td><a href="Samples/Themes">Themes</a></td>
+   <td><a href="Samples/DocumentTabsGrouping">Document Tabs Grouping</a></td>
  </tr>
  </table>
